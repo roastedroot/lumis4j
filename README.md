@@ -1,5 +1,16 @@
 # Lumis4J
 
+> [!IMPORTANT]
+> Lumis4J has moved into [Lumis](https://github.com/leandrocp/lumis). It is maintained there and
+> published as [`sh.lumis:lumis`](https://central.sonatype.com/artifact/sh.lumis/lumis).
+>
+> This repository is archived. `io.roastedroot:lumis4j` 0.0.10 is its last release and stays on
+> Maven Central.
+>
+> - [Java guide](https://docs.lumis.sh/usage/java)
+> - [Migrating from Lumis4J](https://docs.lumis.sh/migrate/lumis4j)
+> - [Source](https://github.com/leandrocp/lumis/tree/main/packages/java/lumis)
+
 **Syntax Highlighter powered by Tree-sitter and Neovim themes - Java Edition**
 
 **110+ languages. 250+ themes. Pure Java execution via WebAssembly.**
@@ -46,7 +57,7 @@ Dependency:
 ### Gradle
 
 ```groovy
-implementation 'io.roastedroot:lumis4j:0.1.0'
+implementation 'io.roastedroot:lumis4j:0.0.10'
 ```
 
 ### Basic Usage
@@ -192,4 +203,5 @@ Special thanks to:
 
 ## Contributing
 
-Contributions welcome! Feel free to open issues or PRs for bugs, features, or improvements.
+This repository is archived. Issues and pull requests are welcome in
+[leandrocp/lumis](https://github.com/leandrocp/lumis).
